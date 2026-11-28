@@ -2,21 +2,21 @@
   "week": [
     {
       "name": "python",
-      "percent": 69.9,
-      "ms": 18340242,
-      "seconds": 18340,
-      "formatted": "5h05m40s"
+      "percent": 70.9,
+      "ms": 19204814,
+      "seconds": 19205,
+      "formatted": "5h20m05s"
     },
     {
       "name": "markdown",
-      "percent": 14.3,
+      "percent": 13.9,
       "ms": 3758678,
       "seconds": 3759,
       "formatted": "1h02m39s"
     },
     {
       "name": "other",
-      "percent": 12.8,
+      "percent": 12.4,
       "ms": 3359339,
       "seconds": 3359,
       "formatted": "0h55m59s"
@@ -30,14 +30,14 @@
     },
     {
       "name": "javascript",
-      "percent": 0.5,
+      "percent": 0.4,
       "ms": 121661,
       "seconds": 122,
       "formatted": "0h02m02s"
     },
     {
       "name": "css",
-      "percent": 0.5,
+      "percent": 0.4,
       "ms": 121056,
       "seconds": 121,
       "formatted": "0h02m01s"
@@ -54,9 +54,9 @@
     {
       "name": "python",
       "percent": 36.1,
-      "ms": 304796879,
-      "seconds": 304797,
-      "formatted": "84h39m57s"
+      "ms": 305661451,
+      "seconds": 305661,
+      "formatted": "84h54m21s"
     },
     {
       "name": "c",
@@ -151,7 +151,7 @@
     },
     {
       "name": "typescript",
-      "percent": 1.7,
+      "percent": 1.6,
       "ms": 13951351,
       "seconds": 13951,
       "formatted": "3h52m31s"
@@ -313,20 +313,21 @@
   ],
   "meta": {
     "algorithmVersion": "1.0.0",
-    "generatedAt": "2026-11-28T15:01:36.179Z",
+    "generatedAt": "2026-11-28T23:21:08.872Z",
     "week": {
-      "totalMs": 26239406,
-      "totalSeconds": 26239,
-      "totalFormatted": "7h17m19s",
+      "totalMs": 27103978,
+      "totalSeconds": 27104,
+      "totalFormatted": "7h31m44s",
       "days": {
         "2026-11-22": 895,
-        "2026-11-27": 25344
+        "2026-11-27": 25375,
+        "2026-11-28": 834
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 10,
-      "countedHeartbeats": 155,
+      "sessionCount": 11,
+      "countedHeartbeats": 160,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 0,
       "inexactIntervalHeartbeats": 0,
@@ -334,9 +335,9 @@
       "rangeEnd": "2026-11-29T07:00:00.000Z"
     },
     "alltime": {
-      "totalMs": 845282811,
-      "totalSeconds": 845283,
-      "totalFormatted": "234h48m03s",
+      "totalMs": 846147383,
+      "totalSeconds": 846147,
+      "totalFormatted": "235h02m27s",
       "days": {
         "2026-04-03": 2037,
         "2026-04-04": 12422,
@@ -482,13 +483,14 @@
         "2026-11-19": 9616,
         "2026-11-20": 8386,
         "2026-11-22": 895,
-        "2026-11-27": 25344
+        "2026-11-27": 25375,
+        "2026-11-28": 834
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 571,
-      "countedHeartbeats": 4536,
+      "sessionCount": 572,
+      "countedHeartbeats": 4541,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 2,
       "inexactIntervalHeartbeats": 1,
