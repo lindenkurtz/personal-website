@@ -2,24 +2,24 @@
   "week": [
     {
       "name": "python",
-      "percent": 70.7,
-      "ms": 20118542,
-      "seconds": 20119,
-      "formatted": "5h35m19s"
+      "percent": 69.6,
+      "ms": 20238542,
+      "seconds": 20239,
+      "formatted": "5h37m19s"
     },
     {
       "name": "markdown",
-      "percent": 16.7,
-      "ms": 4752766,
-      "seconds": 4753,
-      "formatted": "1h19m13s"
+      "percent": 17.2,
+      "ms": 5003941,
+      "seconds": 5004,
+      "formatted": "1h23m24s"
     },
     {
       "name": "other",
-      "percent": 11,
-      "ms": 3115849,
-      "seconds": 3116,
-      "formatted": "0h51m56s"
+      "percent": 11.6,
+      "ms": 3367511,
+      "seconds": 3368,
+      "formatted": "0h56m08s"
     },
     {
       "name": "csv",
@@ -33,9 +33,9 @@
     {
       "name": "python",
       "percent": 36.1,
-      "ms": 306575179,
-      "seconds": 306575,
-      "formatted": "85h09m35s"
+      "ms": 306695179,
+      "seconds": 306695,
+      "formatted": "85h11m35s"
     },
     {
       "name": "c",
@@ -46,10 +46,10 @@
     },
     {
       "name": "markdown",
-      "percent": 8.6,
-      "ms": 73211175,
-      "seconds": 73211,
-      "formatted": "20h20m11s"
+      "percent": 8.7,
+      "ms": 73462350,
+      "seconds": 73462,
+      "formatted": "20h24m22s"
     },
     {
       "name": "javascript",
@@ -60,7 +60,7 @@
     },
     {
       "name": "plaintext",
-      "percent": 3.8,
+      "percent": 3.7,
       "ms": 31833379,
       "seconds": 31833,
       "formatted": "8h50m33s"
@@ -88,10 +88,10 @@
     },
     {
       "name": "other",
-      "percent": 2.9,
-      "ms": 24903306,
-      "seconds": 24903,
-      "formatted": "6h55m03s"
+      "percent": 3,
+      "ms": 25154968,
+      "seconds": 25155,
+      "formatted": "6h59m15s"
     },
     {
       "name": "jsx",
@@ -292,31 +292,32 @@
   ],
   "meta": {
     "algorithmVersion": "1.0.0",
-    "generatedAt": "2026-12-01T01:01:27.236Z",
+    "generatedAt": "2026-12-02T01:11:28.235Z",
     "week": {
-      "totalMs": 28445434,
-      "totalSeconds": 28445,
-      "totalFormatted": "7h54m05s",
+      "totalMs": 29068271,
+      "totalSeconds": 29068,
+      "totalFormatted": "8h04m28s",
       "days": {
         "2026-11-27": 25375,
         "2026-11-28": 834,
-        "2026-11-30": 2237
+        "2026-11-30": 2366,
+        "2026-12-01": 493
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 10,
-      "countedHeartbeats": 162,
+      "sessionCount": 13,
+      "countedHeartbeats": 168,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 0,
       "inexactIntervalHeartbeats": 0,
-      "rangeStart": "2026-11-24T07:00:00.000Z",
-      "rangeEnd": "2026-12-01T07:00:00.000Z"
+      "rangeStart": "2026-11-25T07:00:00.000Z",
+      "rangeEnd": "2026-12-02T07:00:00.000Z"
     },
     "alltime": {
-      "totalMs": 848384045,
-      "totalSeconds": 848384,
-      "totalFormatted": "235h39m44s",
+      "totalMs": 849006882,
+      "totalSeconds": 849007,
+      "totalFormatted": "235h50m07s",
       "days": {
         "2026-04-03": 2037,
         "2026-04-04": 12422,
@@ -464,13 +465,14 @@
         "2026-11-22": 895,
         "2026-11-27": 25375,
         "2026-11-28": 834,
-        "2026-11-30": 2237
+        "2026-11-30": 2366,
+        "2026-12-01": 493
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 574,
-      "countedHeartbeats": 4553,
+      "sessionCount": 577,
+      "countedHeartbeats": 4559,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 2,
       "inexactIntervalHeartbeats": 1,
