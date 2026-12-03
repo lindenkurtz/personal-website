@@ -2,28 +2,28 @@
   "week": [
     {
       "name": "python",
-      "percent": 69.6,
-      "ms": 20238542,
-      "seconds": 20239,
-      "formatted": "5h37m19s"
+      "percent": 77.6,
+      "ms": 30625752,
+      "seconds": 30626,
+      "formatted": "8h30m26s"
     },
     {
       "name": "markdown",
-      "percent": 17.2,
+      "percent": 12.7,
       "ms": 5003941,
       "seconds": 5004,
       "formatted": "1h23m24s"
     },
     {
       "name": "other",
-      "percent": 11.6,
+      "percent": 8.5,
       "ms": 3367511,
       "seconds": 3368,
       "formatted": "0h56m08s"
     },
     {
       "name": "csv",
-      "percent": 1.6,
+      "percent": 1.2,
       "ms": 458277,
       "seconds": 458,
       "formatted": "0h07m38s"
@@ -32,28 +32,28 @@
   "alltime": [
     {
       "name": "python",
-      "percent": 36.1,
-      "ms": 306695179,
-      "seconds": 306695,
-      "formatted": "85h11m35s"
+      "percent": 36.9,
+      "ms": 317082389,
+      "seconds": 317082,
+      "formatted": "88h04m42s"
     },
     {
       "name": "c",
-      "percent": 9.6,
+      "percent": 9.4,
       "ms": 81170558,
       "seconds": 81171,
       "formatted": "22h32m51s"
     },
     {
       "name": "markdown",
-      "percent": 8.7,
+      "percent": 8.5,
       "ms": 73462350,
       "seconds": 73462,
       "formatted": "20h24m22s"
     },
     {
       "name": "javascript",
-      "percent": 8.1,
+      "percent": 8,
       "ms": 68497721,
       "seconds": 68498,
       "formatted": "19h01m38s"
@@ -67,28 +67,28 @@
     },
     {
       "name": "c++",
-      "percent": 3.7,
+      "percent": 3.6,
       "ms": 31325622,
       "seconds": 31326,
       "formatted": "8h42m06s"
     },
     {
       "name": "wolframlanguage",
-      "percent": 3.7,
+      "percent": 3.6,
       "ms": 31247105,
       "seconds": 31247,
       "formatted": "8h40m47s"
     },
     {
       "name": "astro",
-      "percent": 3.4,
+      "percent": 3.3,
       "ms": 28674715,
       "seconds": 28675,
       "formatted": "7h57m55s"
     },
     {
       "name": "other",
-      "percent": 3,
+      "percent": 2.9,
       "ms": 25154968,
       "seconds": 25155,
       "formatted": "6h59m15s"
@@ -151,7 +151,7 @@
     },
     {
       "name": "css",
-      "percent": 0.9,
+      "percent": 0.8,
       "ms": 7237710,
       "seconds": 7238,
       "formatted": "2h00m38s"
@@ -186,7 +186,7 @@
     },
     {
       "name": "mdx",
-      "percent": 0.5,
+      "percent": 0.4,
       "ms": 3831758,
       "seconds": 3832,
       "formatted": "1h03m52s"
@@ -292,32 +292,33 @@
   ],
   "meta": {
     "algorithmVersion": "1.0.0",
-    "generatedAt": "2026-12-02T01:11:28.235Z",
+    "generatedAt": "2026-12-03T06:13:20.534Z",
     "week": {
-      "totalMs": 29068271,
-      "totalSeconds": 29068,
-      "totalFormatted": "8h04m28s",
+      "totalMs": 39455481,
+      "totalSeconds": 39455,
+      "totalFormatted": "10h57m35s",
       "days": {
         "2026-11-27": 25375,
         "2026-11-28": 834,
         "2026-11-30": 2366,
-        "2026-12-01": 493
+        "2026-12-01": 493,
+        "2026-12-02": 10387
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 13,
-      "countedHeartbeats": 168,
+      "sessionCount": 16,
+      "countedHeartbeats": 237,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 0,
       "inexactIntervalHeartbeats": 0,
-      "rangeStart": "2026-11-25T07:00:00.000Z",
-      "rangeEnd": "2026-12-02T07:00:00.000Z"
+      "rangeStart": "2026-11-26T07:00:00.000Z",
+      "rangeEnd": "2026-12-03T07:00:00.000Z"
     },
     "alltime": {
-      "totalMs": 849006882,
-      "totalSeconds": 849007,
-      "totalFormatted": "235h50m07s",
+      "totalMs": 859394092,
+      "totalSeconds": 859394,
+      "totalFormatted": "238h43m14s",
       "days": {
         "2026-04-03": 2037,
         "2026-04-04": 12422,
@@ -466,13 +467,14 @@
         "2026-11-27": 25375,
         "2026-11-28": 834,
         "2026-11-30": 2366,
-        "2026-12-01": 493
+        "2026-12-01": 493,
+        "2026-12-02": 10387
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 577,
-      "countedHeartbeats": 4559,
+      "sessionCount": 580,
+      "countedHeartbeats": 4628,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 2,
       "inexactIntervalHeartbeats": 1,
