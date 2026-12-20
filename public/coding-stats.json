@@ -2,33 +2,40 @@
   "week": [
     {
       "name": "markdown",
-      "percent": 57,
-      "ms": 5384149,
-      "seconds": 5384,
-      "formatted": "1h29m44s"
+      "percent": 57.2,
+      "ms": 6204298,
+      "seconds": 6204,
+      "formatted": "1h43m24s"
     },
     {
       "name": "python",
-      "percent": 40.5,
-      "ms": 3823473,
-      "seconds": 3823,
-      "formatted": "1h03m43s"
+      "percent": 38.9,
+      "ms": 4219875,
+      "seconds": 4220,
+      "formatted": "1h10m20s"
     },
     {
       "name": "other",
-      "percent": 2.6,
+      "percent": 2.2,
       "ms": 243515,
       "seconds": 244,
       "formatted": "0h04m04s"
+    },
+    {
+      "name": "ignore",
+      "percent": 1.7,
+      "ms": 180845,
+      "seconds": 181,
+      "formatted": "0h03m01s"
     }
   ],
   "alltime": [
     {
       "name": "python",
       "percent": 37.1,
-      "ms": 329640966,
-      "seconds": 329641,
-      "formatted": "91h34m01s"
+      "ms": 330037368,
+      "seconds": 330037,
+      "formatted": "91h40m37s"
     },
     {
       "name": "c",
@@ -39,10 +46,10 @@
     },
     {
       "name": "markdown",
-      "percent": 9,
-      "ms": 79753771,
-      "seconds": 79754,
-      "formatted": "22h09m14s"
+      "percent": 9.1,
+      "ms": 80573920,
+      "seconds": 80574,
+      "formatted": "22h22m54s"
     },
     {
       "name": "javascript",
@@ -81,7 +88,7 @@
     },
     {
       "name": "other",
-      "percent": 3,
+      "percent": 2.9,
       "ms": 26230605,
       "seconds": 26231,
       "formatted": "7h17m11s"
@@ -192,18 +199,18 @@
       "formatted": "1h03m52s"
     },
     {
+      "name": "ignore",
+      "percent": 0.4,
+      "ms": 3399568,
+      "seconds": 3400,
+      "formatted": "0h56m40s"
+    },
+    {
       "name": "toml",
       "percent": 0.4,
       "ms": 3374515,
       "seconds": 3375,
       "formatted": "0h56m15s"
-    },
-    {
-      "name": "ignore",
-      "percent": 0.4,
-      "ms": 3218723,
-      "seconds": 3219,
-      "formatted": "0h53m39s"
     },
     {
       "name": "sql",
@@ -285,20 +292,21 @@
   ],
   "meta": {
     "algorithmVersion": "1.0.0",
-    "generatedAt": "2026-12-19T20:52:55.877Z",
+    "generatedAt": "2026-12-20T03:40:05.889Z",
     "week": {
-      "totalMs": 9451137,
-      "totalSeconds": 9451,
-      "totalFormatted": "2h37m31s",
+      "totalMs": 10848533,
+      "totalSeconds": 10849,
+      "totalFormatted": "3h00m49s",
       "days": {
         "2026-12-13": 3823,
-        "2026-12-15": 5628
+        "2026-12-15": 5628,
+        "2026-12-19": 1397
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 2,
-      "countedHeartbeats": 62,
+      "sessionCount": 3,
+      "countedHeartbeats": 67,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 0,
       "inexactIntervalHeartbeats": 0,
@@ -306,9 +314,9 @@
       "rangeEnd": "2026-12-20T07:00:00.000Z"
     },
     "alltime": {
-      "totalMs": 888056378,
-      "totalSeconds": 888056,
-      "totalFormatted": "246h40m56s",
+      "totalMs": 889453774,
+      "totalSeconds": 889454,
+      "totalFormatted": "247h04m14s",
       "days": {
         "2026-04-03": 2037,
         "2026-04-04": 12422,
@@ -464,13 +472,14 @@
         "2026-12-05": 1215,
         "2026-12-11": 523,
         "2026-12-13": 3823,
-        "2026-12-15": 5628
+        "2026-12-15": 5628,
+        "2026-12-19": 1397
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 605,
-      "countedHeartbeats": 4786,
+      "sessionCount": 606,
+      "countedHeartbeats": 4791,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 2,
       "inexactIntervalHeartbeats": 1,
