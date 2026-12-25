@@ -2,28 +2,42 @@
   "week": [
     {
       "name": "python",
-      "percent": 89.3,
+      "percent": 74.7,
       "ms": 8780712,
       "seconds": 8781,
       "formatted": "2h26m21s"
     },
     {
       "name": "markdown",
-      "percent": 8.3,
-      "ms": 820149,
-      "seconds": 820,
-      "formatted": "0h13m40s"
+      "percent": 11.8,
+      "ms": 1390419,
+      "seconds": 1390,
+      "formatted": "0h23m10s"
+    },
+    {
+      "name": "shell",
+      "percent": 8.2,
+      "ms": 965814,
+      "seconds": 966,
+      "formatted": "0h16m06s"
+    },
+    {
+      "name": "other",
+      "percent": 3.3,
+      "ms": 390416,
+      "seconds": 390,
+      "formatted": "0h06m30s"
     },
     {
       "name": "ignore",
-      "percent": 1.8,
+      "percent": 1.5,
       "ms": 180845,
       "seconds": 181,
       "formatted": "0h03m01s"
     },
     {
       "name": "plaintext",
-      "percent": 0.5,
+      "percent": 0.4,
       "ms": 46979,
       "seconds": 47,
       "formatted": "0h00m47s"
@@ -32,7 +46,7 @@
   "alltime": [
     {
       "name": "python",
-      "percent": 37.7,
+      "percent": 37.6,
       "ms": 338421678,
       "seconds": 338422,
       "formatted": "94h00m22s"
@@ -47,9 +61,9 @@
     {
       "name": "markdown",
       "percent": 9,
-      "ms": 80573920,
-      "seconds": 80574,
-      "formatted": "22h22m54s"
+      "ms": 81144190,
+      "seconds": 81144,
+      "formatted": "22h32m24s"
     },
     {
       "name": "javascript",
@@ -60,7 +74,7 @@
     },
     {
       "name": "plaintext",
-      "percent": 3.6,
+      "percent": 3.5,
       "ms": 31880358,
       "seconds": 31880,
       "formatted": "8h51m20s"
@@ -88,10 +102,10 @@
     },
     {
       "name": "other",
-      "percent": 2.9,
-      "ms": 26230605,
-      "seconds": 26231,
-      "formatted": "7h17m11s"
+      "percent": 3,
+      "ms": 26621021,
+      "seconds": 26621,
+      "formatted": "7h23m41s"
     },
     {
       "name": "jsx",
@@ -143,6 +157,13 @@
       "formatted": "3h12m48s"
     },
     {
+      "name": "shell",
+      "percent": 0.9,
+      "ms": 8073622,
+      "seconds": 8074,
+      "formatted": "2h14m34s"
+    },
+    {
       "name": "tsx",
       "percent": 0.8,
       "ms": 7611765,
@@ -155,13 +176,6 @@
       "ms": 7363071,
       "seconds": 7363,
       "formatted": "2h02m43s"
-    },
-    {
-      "name": "shell",
-      "percent": 0.8,
-      "ms": 7107808,
-      "seconds": 7108,
-      "formatted": "1h58m28s"
     },
     {
       "name": "csv",
@@ -292,20 +306,21 @@
   ],
   "meta": {
     "algorithmVersion": "1.0.0",
-    "generatedAt": "2026-12-25T13:02:47.135Z",
+    "generatedAt": "2026-12-25T22:28:48.160Z",
     "week": {
-      "totalMs": 9828685,
-      "totalSeconds": 9829,
-      "totalFormatted": "2h43m49s",
+      "totalMs": 11755185,
+      "totalSeconds": 11755,
+      "totalFormatted": "3h15m55s",
       "days": {
         "2026-12-19": 1397,
-        "2026-12-20": 8431
+        "2026-12-20": 8431,
+        "2026-12-25": 1927
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 2,
-      "countedHeartbeats": 55,
+      "sessionCount": 3,
+      "countedHeartbeats": 67,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 0,
       "inexactIntervalHeartbeats": 0,
@@ -313,9 +328,9 @@
       "rangeEnd": "2026-12-26T07:00:00.000Z"
     },
     "alltime": {
-      "totalMs": 897885063,
-      "totalSeconds": 897885,
-      "totalFormatted": "249h24m45s",
+      "totalMs": 899811563,
+      "totalSeconds": 899812,
+      "totalFormatted": "249h56m52s",
       "days": {
         "2026-04-03": 2037,
         "2026-04-04": 12422,
@@ -473,13 +488,14 @@
         "2026-12-13": 3823,
         "2026-12-15": 5628,
         "2026-12-19": 1397,
-        "2026-12-20": 8431
+        "2026-12-20": 8431,
+        "2026-12-25": 1927
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 607,
-      "countedHeartbeats": 4841,
+      "sessionCount": 608,
+      "countedHeartbeats": 4853,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 2,
       "inexactIntervalHeartbeats": 1,
