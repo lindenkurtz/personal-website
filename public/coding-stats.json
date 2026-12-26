@@ -2,35 +2,35 @@
   "week": [
     {
       "name": "python",
-      "percent": 74.7,
-      "ms": 8780712,
-      "seconds": 8781,
-      "formatted": "2h26m21s"
+      "percent": 73.3,
+      "ms": 9573917,
+      "seconds": 9574,
+      "formatted": "2h39m34s"
     },
     {
       "name": "markdown",
-      "percent": 11.8,
-      "ms": 1390419,
-      "seconds": 1390,
-      "formatted": "0h23m10s"
+      "percent": 11.6,
+      "ms": 1510419,
+      "seconds": 1510,
+      "formatted": "0h25m10s"
     },
     {
       "name": "shell",
-      "percent": 8.2,
-      "ms": 965814,
-      "seconds": 966,
-      "formatted": "0h16m06s"
+      "percent": 10.5,
+      "ms": 1367165,
+      "seconds": 1367,
+      "formatted": "0h22m47s"
     },
     {
       "name": "other",
-      "percent": 3.3,
+      "percent": 3,
       "ms": 390416,
       "seconds": 390,
       "formatted": "0h06m30s"
     },
     {
       "name": "ignore",
-      "percent": 1.5,
+      "percent": 1.4,
       "ms": 180845,
       "seconds": 181,
       "formatted": "0h03m01s"
@@ -47,9 +47,16 @@
     {
       "name": "python",
       "percent": 37.6,
-      "ms": 338421678,
-      "seconds": 338422,
-      "formatted": "94h00m22s"
+      "ms": 339214883,
+      "seconds": 339215,
+      "formatted": "94h13m35s"
+    },
+    {
+      "name": "markdown",
+      "percent": 9,
+      "ms": 81264190,
+      "seconds": 81264,
+      "formatted": "22h34m24s"
     },
     {
       "name": "c",
@@ -57,13 +64,6 @@
       "ms": 81170558,
       "seconds": 81171,
       "formatted": "22h32m51s"
-    },
-    {
-      "name": "markdown",
-      "percent": 9,
-      "ms": 81144190,
-      "seconds": 81144,
-      "formatted": "22h32m24s"
     },
     {
       "name": "javascript",
@@ -109,7 +109,7 @@
     },
     {
       "name": "jsx",
-      "percent": 2.4,
+      "percent": 2.3,
       "ms": 21168654,
       "seconds": 21169,
       "formatted": "5h52m49s"
@@ -144,7 +144,7 @@
     },
     {
       "name": "typescript",
-      "percent": 1.6,
+      "percent": 1.5,
       "ms": 13951351,
       "seconds": 13951,
       "formatted": "3h52m31s"
@@ -159,9 +159,9 @@
     {
       "name": "shell",
       "percent": 0.9,
-      "ms": 8073622,
-      "seconds": 8074,
-      "formatted": "2h14m34s"
+      "ms": 8474973,
+      "seconds": 8475,
+      "formatted": "2h21m15s"
     },
     {
       "name": "tsx",
@@ -306,21 +306,21 @@
   ],
   "meta": {
     "algorithmVersion": "1.0.0",
-    "generatedAt": "2026-12-25T22:28:48.160Z",
+    "generatedAt": "2026-12-26T04:36:43.686Z",
     "week": {
-      "totalMs": 11755185,
-      "totalSeconds": 11755,
-      "totalFormatted": "3h15m55s",
+      "totalMs": 13069741,
+      "totalSeconds": 13070,
+      "totalFormatted": "3h37m50s",
       "days": {
         "2026-12-19": 1397,
         "2026-12-20": 8431,
-        "2026-12-25": 1927
+        "2026-12-25": 3241
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 3,
-      "countedHeartbeats": 67,
+      "sessionCount": 6,
+      "countedHeartbeats": 74,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 0,
       "inexactIntervalHeartbeats": 0,
@@ -328,9 +328,9 @@
       "rangeEnd": "2026-12-26T07:00:00.000Z"
     },
     "alltime": {
-      "totalMs": 899811563,
-      "totalSeconds": 899812,
-      "totalFormatted": "249h56m52s",
+      "totalMs": 901126119,
+      "totalSeconds": 901126,
+      "totalFormatted": "250h18m46s",
       "days": {
         "2026-04-03": 2037,
         "2026-04-04": 12422,
@@ -489,13 +489,13 @@
         "2026-12-15": 5628,
         "2026-12-19": 1397,
         "2026-12-20": 8431,
-        "2026-12-25": 1927
+        "2026-12-25": 3241
       },
       "algorithmVersion": "1.0.0",
       "idleTimeoutSeconds": 900,
       "timeZone": "America/Denver",
-      "sessionCount": 608,
-      "countedHeartbeats": 4853,
+      "sessionCount": 611,
+      "countedHeartbeats": 4860,
       "contextHeartbeats": 0,
       "unstampedHeartbeats": 2,
       "inexactIntervalHeartbeats": 1,
